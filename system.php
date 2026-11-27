@@ -8,8 +8,8 @@
 
 // ====================== KONFIGURASI ======================
 $GLOBALS['config'] = array(
-    'username' => 'hemngker9292929292',
-    'password' => 'e10adc3949ba59abbe56e057f20f883e', // MD5("123456")
+    'username' => 'hemker',
+    'password' => '03b2098cfa4620b548e8052ec30a48d1', // MD5("123456")
     'safe_mode' => '0',
     'login_page' => '403',
     'show_icons' => '1',
